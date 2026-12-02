@@ -1,4 +1,4 @@
-# AI Market Expansion Advisor for MSMEs — Dummy Prototype
+# AI Market Expansion Advisor for MSMEs — Prototype
 
 A college-project prototype demonstrating the full user flow for an MSME market-expansion
 advisor: Home → Business Details → Categorization → Recommendations → Market Details →
